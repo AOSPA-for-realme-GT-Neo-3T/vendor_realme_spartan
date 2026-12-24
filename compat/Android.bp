@@ -1,0 +1,9 @@
+// AOSPA's external/tinycompress (and its CAF repos) take the downstream
+// kernel's UAPI headers from "qti_kernel_headers", which CAF devices get with
+// their msm kernel. This device runs an upstream (ACK) kernel, whose UAPI
+// headers are the ones bionic already ships, so an empty library is enough.
+cc_library_headers {
+    name: "qti_kernel_headers",
+    vendor_available: true,
+    recovery_available: true,
+}
