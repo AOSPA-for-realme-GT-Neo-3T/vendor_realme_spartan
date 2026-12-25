@@ -1,0 +1,66 @@
+// Dolby Atmos for the speakers and headphones of this phone, 64 bit, from the vendor image of a public ROM for it.
+// Used by device/realme/spartan/dolby.
+cc_prebuilt_library_shared {
+    name: "libdapparamstorage",
+    srcs: ["lib64/libdapparamstorage.so"],
+    compile_multilib: "64",
+    check_elf_files: false,
+    strip: { none: true },
+    vendor: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libdlbdsservice",
+    srcs: ["lib64/libdlbdsservice.so"],
+    compile_multilib: "64",
+    check_elf_files: false,
+    strip: { none: true },
+    vendor: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libdlbpreg",
+    srcs: ["lib64/libdlbpreg.so"],
+    compile_multilib: "64",
+    check_elf_files: false,
+    strip: { none: true },
+    vendor: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "vendor.dolby.hardware.dms@2.0",
+    srcs: ["lib64/vendor.dolby.hardware.dms@2.0.so"],
+    compile_multilib: "64",
+    check_elf_files: false,
+    strip: { none: true },
+    vendor: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "vendor.dolby.hardware.dms@2.0-impl",
+    srcs: ["lib64/vendor.dolby.hardware.dms@2.0-impl.so"],
+    compile_multilib: "64",
+    check_elf_files: false,
+    strip: { none: true },
+    vendor: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libswdap",
+    srcs: ["lib64/libswdap.so"],
+    compile_multilib: "64",
+    check_elf_files: false,
+    strip: { none: true },
+    relative_install_path: "soundfx",
+    vendor: true,
+}
+
+cc_prebuilt_binary {
+    name: "vendor.dolby.hardware.dms@2.0-service",
+    srcs: ["vendor.dolby.hardware.dms@2.0-service"],
+    relative_install_path: "hw",
+    compile_multilib: "64",
+    check_elf_files: false,
+    strip: { none: true },
+    vendor: true,
+}
