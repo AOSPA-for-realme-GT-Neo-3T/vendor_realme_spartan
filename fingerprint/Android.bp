@@ -1,5 +1,5 @@
-// JIIOV fingerprint library from the stock RMX3371 vendor image.
-// Needs libQSEEComAPI and libion (device/realme/rmx3371_mainline/fingerprint).
+// JIIOV fingerprint library from the stock spartan vendor image.
+// Needs libQSEEComAPI and libion (device/realme/spartan/fingerprint).
 cc_prebuilt_library_shared {
     name: "anc.hal",
     srcs: ["anc.hal.so"],
